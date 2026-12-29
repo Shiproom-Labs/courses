@@ -16,6 +16,20 @@ python3 software-architecture/last_seat_lab.py unsafe   # two people get one sea
 python3 software-architecture/last_seat_lab.py safe     # the corrected version
 ```
 
+## It Worked in the Demo
+
+A systems design course told through one small app. Pet Portraits launches with three users, then breaks again and again as the crowd grows. Each chapter shows what failed, why the obvious fix does not work, and what does.
+
+- **[Read the course (PDF)](systems-design/It-Worked-in-the-Demo.pdf)**: 13 chapters, from one request to sharding, with a field card for finding what broke
+- **[Get the lab](systems-design/pet_portraits_lab.py)**: run every failure yourself
+
+This lab is also one file, with the same requirements.
+
+```sh
+python3 systems-design/pet_portraits_lab.py          # every experiment
+python3 systems-design/pet_portraits_lab.py outage   # why retries can keep a provider down
+```
+
 ## License
 
 - **Code:** [MIT](LICENSE-CODE.txt). Use it however you like.
